@@ -1,4 +1,4 @@
-<h1 align="center">Samuel Adonai</h1>
+<h1 align="center">Kizito Shane</h1>
 <h3 align="center">Lead Data Engineer · Big Data & ML Infrastructure</h3>
 
 <p align="center">
