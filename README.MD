@@ -5,16 +5,7 @@
   I architect <b>high-volume Hadoop and Spark-driven data pipelines</b> with a strong foundation in automated CI/CD deployments and transitioning complex analytics models into resilient microservices.
 </p>
 
-<p align="center">
-  <a href="https://github.com/xsamdonai">
-    <img src="https://img.shields.io/github/followers/xsamdonai?label=Followers&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/xsamdonai?tab=repositories">
-    <img src="https://img.shields.io/github/stars/xsamdonai?label=Stars&style=for-the-badge" />
-  </a>
-</p>
 
----
 
 ## 📊 Language Usage
 
