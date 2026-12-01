@@ -10,7 +10,7 @@
 ## 📊 Language Usage
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xsamdonai&layout=compact&theme=transparent&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kizitoshane&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
 ---
